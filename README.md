@@ -1,4 +1,19 @@
 # soroban-fixed-point-math
+
+> **Zenith Protocols fork.** Upstream [script3/soroban-fixed-point-math][up] is
+> released only against `soroban-sdk` 25 on crates.io, which blocks consumers from
+> moving to protocol 26. This branch is upstream's own unreleased [`p26`][p26]
+> branch with the dependency pinned to the released `soroban-sdk = "26"` instead of
+> `26.0.0-rc.1`. The library source is byte-identical to upstream `main`; the SDK
+> port is a manifest change only, and all 268 upstream tests pass against it.
+>
+> Consumed by [zenex-contracts][zc]. Retire this fork once upstream publishes a
+> protocol-26 release to crates.io.
+>
+> [up]: https://github.com/script3/soroban-fixed-point-math
+> [p26]: https://github.com/script3/soroban-fixed-point-math/tree/p26
+> [zc]: https://github.com/zenith-protocols/zenex-contracts
+
 A fixed-point math library for Soroban smart contacts.
 
 ## Safety
