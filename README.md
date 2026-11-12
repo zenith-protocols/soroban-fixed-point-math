@@ -1,4 +1,8 @@
 # soroban-fixed-point-math
+
+> Zenith Protocols fork of [script3/soroban-fixed-point-math](https://github.com/script3/soroban-fixed-point-math):
+> upstream `p26` with `soroban-sdk` pinned to `28`. Retire once upstream publishes a protocol-28 release.
+
 A fixed-point math library for Soroban smart contacts.
 
 ## Safety
